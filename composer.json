@@ -1,0 +1,13 @@
+{
+    "require": {
+        "anthropic-ai/sdk": "^1.20",
+        "guzzlehttp/guzzle": "^8.7",
+        "webklex/php-imap": "^6.2",
+        "phpmailer/phpmailer": "^7.5"
+    },
+    "config": {
+        "allow-plugins": {
+            "php-http/discovery": true
+        }
+    }
+}
